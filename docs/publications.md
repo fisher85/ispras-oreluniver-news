@@ -9,6 +9,12 @@
 
 - Никольская А. Г., Рыболовлев Д. А. [**On the Formalization of Constrained Adversarial Attacks in Network Traffic Analysis.**](https://openreview.net/pdf?id=8CQ8R9qXaq)
   MathAI 2026, Образовательный центр «Сириус», Сочи, 30 марта - 3 апреля 2026.
+  
+- Nikolskaya, A.G., Rybolovlev, D.A. [**On the Formalization of Constrained Adversarial Attacks in Network Traffic Analysis**]. (https://doi.org/10.1134/S0361768826700544) Programming and Computer Software, 2026, Vol. 52, No. 6, pp. 596–601.
+
+- Никольская А. Г., Рыболовлев Д. А. [**Доменные ограничения в состязательных атаках уклонения, обусловленные протоколом TCP.**](https://mmst.unn.ru/wp-content/uploads/2026/11/MMST2026_Proceedings.pdf) XXVI Международная конференция «Математическое моделирование и суперкомпьютерные технологии», Нижний Новгород, ННГУ, 16–18 ноября 2026.
+
+
 
 ## 2025
 
